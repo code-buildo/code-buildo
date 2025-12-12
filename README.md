@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-I am a seasoned **Full Stack Developer** with **10 years of experience** in building scalable, robust applications across the entire development stack. My expertise spans from frontend user interfaces to backend services, databases, and cloud infrastructure. I thrive in collaborative environments and excel at solving complex technical challenges while maintaining clear communication with teams and stakeholders.
+I am a experienced **Full Stack Developer** with **10 years of experience** in building scalable, robust applications across the entire development stack. My expertise spans from frontend user interfaces to backend services, databases, and cloud infrastructure. I thrive in collaborative environments and excel at solving complex technical challenges while maintaining clear communication with teams and stakeholders.
 
 ---
 
