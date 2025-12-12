@@ -1,4 +1,4 @@
-# 👋 Hi, I'm a Senior Full Stack Developer
+# 👋 Senior Full Stack Developer
 
 <div align="center">
 
