@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**10+ Years of Experience | Problem Solver | Technical Leader**
+**10 Years of Experience | Problem Solver | Technical Leader**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?style=flat-square&logo=github)](https://github.com/code-buildo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com)
