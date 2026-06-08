@@ -1,4 +1,4 @@
-# 👋 Senior Full Stack Developer
+# 👋 Senior Full Stack AI Engineer
 
 <div align="center">
 
